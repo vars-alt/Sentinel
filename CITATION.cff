@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use Sentinel, cite this repository."
+title: "Sentinel: ML-Based Detection of Suspicious Activity in AI Services"
+authors:
+  - family-names: "Pateel"
+    given-names: "Varshini"
+version: 1.0.0
+date-released: 2026-11-28
