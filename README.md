@@ -41,4 +41,4 @@ This is a portfolio demonstration, not a validated production detector. The synt
 Sentinel is for defensive analysis of labelled telemetry in a controlled lab. It does not include exploit code. The Range integration is a planned next step; the included dataset is generated locally. Mirage and Aegis are separate projects.
 
 ## License
-MIT; see `LICENSE`.
+MIT.
